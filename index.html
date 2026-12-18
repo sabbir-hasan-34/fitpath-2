@@ -31,7 +31,7 @@ nav button.on{color:var(--c);background:color-mix(in srgb,var(--c) 13%,#fff);box
 .ex{display:flex;gap:12px;align-items:center;margin:8px 0}.ex svg{width:88px;flex:none;background:#f3f4f8;border-radius:12px}
 .fig.big{width:min(78vw,320px);margin:6px auto;background:#f3f4f8;border-radius:20px}
 #ld{position:fixed;inset:0;z-index:100;background:#fff;display:grid;place-content:center;text-align:center;opacity:0;pointer-events:none;transition:opacity .25s}#ld.on{opacity:1;pointer-events:all}
-#ld p{font-weight:800;color:#374151;margin:6px 0}.db{font-size:3.4rem;animation:lift .6s ease-in-out infinite alternate}@keyframes lift{to{transform:translateY(-16px) rotate(-12deg)}}
+#ld p{font-weight:800;color:#374151;margin:6px 0}
 .bar2{position:fixed;top:0;left:0;right:0;height:5px}.bar2 i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff6a3d,#ff2e7e,#7c3aed,#2563eb,#16a34a)}#ld.on .bar2 i{animation:fill .7s ease-out forwards}@keyframes fill{to{width:100%}}
 #wo{position:fixed;inset:0;z-index:50;background:linear-gradient(180deg,#fff1ea,#fff 45%,#eef3ff);overflow:auto;padding:env(safe-area-inset-top) 18px 20px;text-align:center}
 .wt{display:flex;align-items:center;gap:10px;margin-top:10px}.wt .x{width:44px;margin:0;padding:8px}.bar{flex:1;height:8px;background:#0000001a;border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#ff6a3d,#ff2e7e)}
@@ -52,11 +52,29 @@ main[data-t=chal]{max-width:1140px}body:has(main[data-t=chal]){background:#fdf8f
 .chb{padding:18px 20px 22px}.chb h3{font-size:1.35rem;line-height:1.2;margin:0 0 10px;font-weight:600}.cd{color:#4b5563;font-size:.9rem;margin:0 0 6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 button.vc{background:linear-gradient(90deg,#d71f2f,#7b4ab0);border-radius:12px;padding:15px;font-weight:600;margin-top:14px;box-shadow:none}
 .dg{display:grid;grid-template-columns:repeat(10,1fr);gap:5px}.dg button{margin:0;padding:7px 0;font-size:.72rem;background:#f3f4f8;color:#374151;box-shadow:none;border-radius:8px}.dg button.dn{background:#16a34a;color:#fff}.dg button.cs{outline:2px solid #d71f2f}.dg button:disabled{opacity:.35}
-</style></head><body><div id="ld" class="on"><div class="bar2"><i></i></div><div class="db">🏋️</div><p>Racking the weights…</p></div><main id="app"></main>
+.db{width:150px;height:112px;margin:0 auto 4px}.db svg{width:100%;height:100%;overflow:visible}
+.lf{transform-origin:80px 60px;animation:lf .9s ease-in-out infinite alternate}@keyframes lf{from{transform:translateY(10px) rotate(-4deg)}to{transform:translateY(-14px) rotate(4deg)}}
+.sh{transform-origin:80px 108px;animation:shd .9s ease-in-out infinite alternate}@keyframes shd{from{transform:scaleX(1);opacity:1}to{transform:scaleX(.55);opacity:.45}}
+.sp circle{transform-box:fill-box;transform-origin:center;animation:spk .9s ease-in-out infinite alternate}.sp circle:nth-child(2){animation-delay:.3s}.sp circle:nth-child(3){animation-delay:.6s}@keyframes spk{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}
+.lt{aspect-ratio:1;background:#f3f4f8;border-radius:14px;overflow:hidden;flex:none}.ex2 .lt{width:112px}.ex .lt{width:88px}.lt.big{width:min(78vw,320px);margin:6px auto;border-radius:20px}.lt svg{display:block}
+button:disabled{opacity:.5;cursor:default}
+@media(max-width:420px){nav button{font-size:.54rem}nav button span{font-size:1.15rem}}
+.hm{display:flex;flex-direction:column;gap:10px;min-height:140px;max-height:52vh;overflow:auto;padding:2px}
+.bb{max-width:90%;padding:10px 13px;border-radius:18px;font-size:.93rem;line-height:1.45;overflow-wrap:anywhere;animation:up .3s both}
+.bb.u{align-self:flex-end;background:linear-gradient(135deg,#ff6a3d,#ff2e7e);color:#fff;border-bottom-right-radius:6px}
+.bb.a{align-self:flex-start;background:#f3f4f8;border-bottom-left-radius:6px}.bb.a a{color:#0e7490}
+.src{margin-top:8px;border-top:1px solid #0000001a;padding-top:6px;font-size:.78rem;color:#4b5563}
+.warn{background:#fef2f2;border:1px solid #fecaca;color:#991b1b;border-radius:12px;padding:8px 10px;font-size:.9rem}
+.tp i{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:#9ca3af;animation:tp 1s infinite}.tp i:nth-child(2){animation-delay:.15s}.tp i:nth-child(3){animation-delay:.3s}@keyframes tp{50%{transform:translateY(-5px);opacity:.5}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{width:auto;margin:0;padding:6px 12px;font-size:.8rem;background:#f7f8fb;color:#374151;border:1px solid var(--b);box-shadow:none;border-radius:99px;font-weight:600;text-align:left}.chips button.on{background:#e0f7fa;border-color:#0891b2;color:#0e7490}
+.hsend{display:grid;grid-template-columns:1fr auto;gap:8px}.hsend button{width:auto;margin:0;padding:0 18px}
+@media(prefers-reduced-motion:reduce){.db *,.bb,.tp i{animation:none!important}}
+</style></head><body><div id="ld" class="on"><div class="bar2"><i></i></div><div class="db"><svg viewBox="0 0 160 120" aria-hidden="true"><ellipse class="sh" cx="80" cy="108" rx="42" ry="5" fill="#0000001f"/><g class="lf"><rect x="20" y="42" width="12" height="36" rx="5" fill="#111827"/><rect x="32" y="30" width="15" height="60" rx="6" fill="#ff6a3d"/><rect x="47" y="55" width="66" height="10" rx="5" fill="#9ca3af"/><rect x="113" y="30" width="15" height="60" rx="6" fill="#ff2e7e"/><rect x="128" y="42" width="12" height="36" rx="5" fill="#111827"/><rect x="36" y="36" width="4" height="48" rx="2" fill="#fff" opacity=".35"/><rect x="117" y="36" width="4" height="48" rx="2" fill="#fff" opacity=".35"/></g><g class="sp"><circle cx="24" cy="20" r="4" fill="#f59e0b"/><circle cx="138" cy="16" r="5" fill="#7c3aed"/><circle cx="80" cy="6" r="3.5" fill="#2563eb"/></g></svg></div><p>Racking the weights…</p></div><main id="app"></main>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
 <script>
 /* ===== OWNER SETTINGS (edit these) ===== */
 const CFG={
@@ -68,6 +86,16 @@ const CFG={
   PREMIUM:["sabbirhasan34.ipe@gmail.com"]   // approved premium emails (lowercase) – add one per approved user
 };
 /* ======================================= */
+Object.assign(CFG,{
+  HEALTH_AI:"",        // URL of the healthAsk Cloud Function (see SETUP.md). Empty = chat shows the studies' own conclusions, no AI text.
+  FREE_AI_DAILY:5,     // research questions per day for non-VIP users
+  LOTTIE:{             // Lottie JSON files from LottieFiles. Add only the ones you downloaded; others keep the built-in figure.
+    loader:"",         // e.g. "anim/loader.json" (replaces the dumbbell loader)
+    // jack:"anim/jack.json", squat:"anim/squat.json", lunge:"anim/lunge.json", pushup:"anim/pushup.json",
+    // crunch:"anim/crunch.json", plank:"anim/plank.json", bridge:"anim/bridge.json", hinge:"anim/hinge.json",
+    // press:"anim/press.json", row:"anim/row.json", curl:"anim/curl.json", lateral:"anim/lateral.json", march:"anim/march.json"
+  }
+});
 const $=s=>document.querySelector(s),esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const td=()=>new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
 let S;try{S=JSON.parse(localStorage.getItem("fp"))}catch(e){}S=S||{done:{},water:{},wlog:[]};
@@ -148,7 +176,7 @@ const rest=()=>({lose:45,maintain:60,gain:75})[S.p.goal||"lose"];
 const genLine=v=>{$("#ao").textContent=v?`"${v.trim().toLowerCase()}",`:""};
 const TIP={lose:"Cutting: strength training protects your muscle while the deficit burns fat. Cardio finishes the job.",maintain:"Holding the line: train consistently, eat at maintenance and weigh in weekly.",gain:"Bulking smart: lift progressively, eat in a small surplus and sleep 7–9 hours. Be patient."};
 const GLB={lose:["🔥","Fat-loss mission"],maintain:["⚖️","Maintenance mission"],gain:["💪","Muscle-gain mission"]};
-const TABS=[["today","🏠","Today","#ff6a3d"],["plan","📅","Plan","#2563eb"],["food","🥗","Fuel","#16a34a"],["prog","📈","Progress","#7c3aed"],["chal","🏆","Challenge","#dc2626"],["me","👤","Me","#0ea5e9"],["prem","⭐","VIP","#f59e0b"]];
+const TABS=[["today","🏠","Today","#ff6a3d"],["plan","📅","Plan","#2563eb"],["food","🥗","Fuel","#16a34a"],["prog","📈","Progress","#7c3aed"],["chal","🏆","Challenge","#dc2626"],["hai","🩺","Health AI","#0891b2"],["me","👤","Me","#0ea5e9"],["prem","⭐","VIP","#f59e0b"]];
 const tick=(k,v)=>{S.done[k]=v;save();render()};
 const wat=x=>{const c=S.water[td()]||0;S.water[td()]=Math.max(0,c+x);save();render()};
 function logW(){const v=parseFloat($("#nw").value);if(!(v>30&&v<300))return;S.wlog=S.wlog.filter(x=>x.d!=td());S.wlog.push({d:td(),w:v});S.wlog.sort((a,b)=>a.d<b.d?-1:1);save();render()}
@@ -178,8 +206,9 @@ function render(){const A=$("#app");A.className=fresh?"pg":"";A.dataset.t=tab;fr
  if(tab=="food")h+=food(c);
  if(tab=="prog"){const ch=G=="gain"?cur-p.w:p.w-cur,to=G=="gain"?Math.max(0,p.t-cur):G=="lose"?Math.max(0,cur-p.t):Math.abs(cur-p.t);
   h+=`<div class="card"><div class="st"><div><b>${ch.toFixed(1)}</b>kg ${G=="gain"?"gained":"lost"}</div><div><b>${to.toFixed(1)}</b>kg ${G=="maintain"?"off target":"to go"}</div><div><b>${dn}/${tot}</b>sessions</div></div>${chart()}<div class="row"><input id="nw" type="number" step=".1" placeholder="Today's weight (kg)"><button style="margin:0" onclick="logW()">Log weigh-in</button></div><p class="m">BMI now: ${(cur/(p.h/100)**2).toFixed(1)}</p></div>`}
- if(tab=="me")h+=`<div class="card"><h2>👤 My details & mission</h2><p class="m">Change your goal, target, schedule or diet and your workout and fuel plan rebuild instantly.</p></div>`+form(p,1)+(FB?(U?`<p class="m">Signed in as ${esc(U.email)}</p><button class="g" onclick="signOut()">Sign out</button>`:`<button onclick="signIn()">🔐 Sign in with Google to back up my data</button>`):"")+`<button class="g" onclick="if(confirm('Delete your profile and all progress?')){S={done:{},water:{},wlog:[]};save();render()}">Reset app</button>`;
+ if(tab=="me")h+=`<div class="card"><h2>👤 My details & mission</h2><p class="m">Change your goal, target, schedule or diet and your workout and fuel plan rebuild instantly.</p></div>`+form(p,1)+remCard()+(FB?(U?`<p class="m">Signed in as ${esc(U.email)}</p><button class="g" onclick="signOut()">Sign out</button>`:`<button onclick="signIn()">🔐 Sign in with Google to back up my data</button>`):"")+`<button class="g" onclick="if(confirm('Delete your profile and all progress?')){S={done:{},water:{},wlog:[]};save();render()}">Reset app</button>`;
  if(tab=="chal")h+=chalView();
+ if(tab=="hai")h+=healthChat();
  if(tab=="prem")h+=vipHub();
  if(tab=="prem")h+=`<div class="card"><h2>⭐ VIP Membership</h2>${prem()?"<p>✅ VIP is active for "+esc(p.email)+". Full training plan and fuel guide unlocked. 🔥</p>":`<p><b>Rookie pass (free):</b> first ${CFG.FREE_WEEKS} weeks of training, hydration and progress tracking.<br><b>VIP:</b> your full ${p.wk}-week plan + calories, macros and meal plan.</p><p class="m">Request access with ${esc(p.email)}. Once approved, reopen the app.</p><button onclick="reqPrem()">Request VIP access</button><p id="rq" class="m"></p>`}</div>`+(isOwner()?ownerCard():!FB&&p.email.toLowerCase()==CFG.OWNER?`<div class="card"><h2>🔑 Owner panel</h2><p class="m">Approve a member: enter their email, paste the generated line into PREMIUM in index.html, then re-upload.</p><input type="email" placeholder="member@email.com" oninput="genLine(this.value)"><p><code id="ao"></code></p></div>`:"");
  h+=`<p class="m">General fitness guidance only, not medical advice. Stop if you feel pain, dizziness or chest discomfort, and consult a doctor before starting if you have a health condition.</p>`;A.innerHTML=h;if($("#ot")&&ROWS.length)drawUsers()}
@@ -204,7 +233,13 @@ const MM={squat:"l",lunge:"l",bridge:"l",hinge:"l",pushup:"c",press:"s",lateral:
 const TP=(x1,y1,x2,y2,a,b)=>{const dx=x2-x1,dy=y2-y1,l=Math.hypot(dx,dy)||1,nx=-dy/l,ny=dx/l,f=n=>n.toFixed(1);return`M${f(x1+nx*a)} ${f(y1+ny*a)}L${f(x2+nx*b)} ${f(y2+ny*b)}A${b} ${b} 0 0 0 ${f(x2-nx*b)} ${f(y2-ny*b)}L${f(x1-nx*a)} ${f(y1-ny*a)}A${a} ${a} 0 0 0 ${f(x1+nx*a)} ${f(y1+ny*a)}Z`},LP=(a,b,f)=>[a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f];
 const DBL='<g class="dw" fill="#1f2937" stroke="none"><rect x="-11" y="-7" width="5" height="14" rx="2"/><rect x="-6" y="-2" width="12" height="4"/><rect x="6" y="-7" width="5" height="14" rx="2"/></g>',MUS='<path class="mu" fill="#2f80ed" stroke="#1d4ed8" stroke-width=".6" opacity="0"/>',MUM='<path class="mu" fill="#2f80ed" stroke="#1d4ed8" stroke-width=".6" opacity="0" transform="translate(200,0) scale(-1,1)"/>';
 const LIMB=(c,t)=>`<g class="${c}" ${c=="bk"?`transform="${t}" fill="url(#sd)"`:'fill="url(#sk)"'}><path class="th"/><path class="ca"/><ellipse class="ft" rx="7" ry="4"/><path class="u"/><path class="f"/><circle class="hd" r="5"/></g>`;
-const fig=(t,c="")=>{const fr=FR.test(t),dw=S&&S.p&&S.p.e!="n"&&/press|curl|row|lateral|hinge/.test(t),m=MM[t]||"";return`<svg class="fig ${c}" data-t="${t}" data-m="${m}" data-f="${fr?1:0}" viewBox="0 0 200 140" role="img" aria-label="${t} exercise animation"><defs><linearGradient id="sk" x1="0" x2="1"><stop offset="0" stop-color="#f4f0ec"/><stop offset="1" stop-color="#d3ccc6"/></linearGradient><linearGradient id="sd" x1="0" x2="1"><stop offset="0" stop-color="#d8d1cb"/><stop offset="1" stop-color="#b8b0a9"/></linearGradient></defs><line x1="10" y1="127" x2="190" y2="127" stroke="#0000002e" stroke-width="3" stroke-linecap="round"/><g stroke="#8b8f98" stroke-width=".7" stroke-linejoin="round">${LIMB("bk",fr?"translate(200,0) scale(-1,1)":"translate(-7,0)")}<path class="nk" fill="url(#sd)"/><path class="tr" fill="url(#sk)"/>${LIMB("fk","")}<path class="sho" fill="#111827"/><path class="sho2" fill="#111827" transform="translate(200,0) scale(-1,1)"/>${m&&"sab".includes(m)||m=="l"?MUS:MUS}${fr&&"sal".includes(m)&&m?MUM:""}<circle class="h" r="11" fill="url(#sk)"/>${dw?DBL+(fr?DBL:""):""}</g></svg>`};
+const fig0=(t,c="")=>{const fr=FR.test(t),dw=S&&S.p&&S.p.e!="n"&&/press|curl|row|lateral|hinge/.test(t),m=MM[t]||"";return`<svg class="fig ${c}" data-t="${t}" data-m="${m}" data-f="${fr?1:0}" viewBox="0 0 200 140" role="img" aria-label="${t} exercise animation"><defs><linearGradient id="sk" x1="0" x2="1"><stop offset="0" stop-color="#f4f0ec"/><stop offset="1" stop-color="#d3ccc6"/></linearGradient><linearGradient id="sd" x1="0" x2="1"><stop offset="0" stop-color="#d8d1cb"/><stop offset="1" stop-color="#b8b0a9"/></linearGradient></defs><line x1="10" y1="127" x2="190" y2="127" stroke="#0000002e" stroke-width="3" stroke-linecap="round"/><g stroke="#8b8f98" stroke-width=".7" stroke-linejoin="round">${LIMB("bk",fr?"translate(200,0) scale(-1,1)":"translate(-7,0)")}<path class="nk" fill="url(#sd)"/><path class="tr" fill="url(#sk)"/>${LIMB("fk","")}<path class="sho" fill="#111827"/><path class="sho2" fill="#111827" transform="translate(200,0) scale(-1,1)"/>${m&&"sab".includes(m)||m=="l"?MUS:MUS}${fr&&"sal".includes(m)&&m?MUM:""}<circle class="h" r="11" fill="url(#sk)"/>${dw?DBL+(fr?DBL:""):""}</g></svg>`};
+/* ===== Lottie support: set CFG.LOTTIE[pose] to a Lottie JSON file; if it is missing or fails, the built-in figure is used ===== */
+const LTC={},LTBAD=new Set(),LTA=[],ltUrl=t=>(CFG.LOTTIE&&CFG.LOTTIE[t])||"";
+const ltData=u=>LTC[u]||(LTC[u]=fetch(u).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}));
+const fig=(t,c="")=>{const u=ltUrl(t);return u&&window.lottie&&!LTBAD.has(u)?`<div class="lt ${c}" data-lt="${esc(u)}" data-t="${esc(t)}" data-c="${esc(c)}" role="img" aria-label="${esc(t)} exercise animation"></div>`:fig0(t,c)};
+function ltInit(){for(let i=LTA.length-1;i>=0;i--)if(!LTA[i].el.isConnected){LTA[i].a.destroy();LTA.splice(i,1)}
+ document.querySelectorAll(".lt:not([data-i])").forEach(el=>{el.dataset.i=1;const u=el.dataset.lt;ltData(u).then(d=>{if(!el.isConnected)return;const a=lottie.loadAnimation({container:el,renderer:"svg",loop:true,autoplay:!matchMedia("(prefers-reduced-motion:reduce)").matches,animationData:JSON.parse(JSON.stringify(d))});LTA.push({a,el})}).catch(()=>{LTBAD.add(u);if(el.isConnected)el.outerHTML=fig0(el.dataset.t,el.dataset.c)})})}
 function drawFig(el,k){const P=POSE[el.dataset.t]||POSE.march,fr=el.dataset.f=="1",m=el.dataset.m,v=P[0].map((x,i)=>x+(P[1][i]-x)*k),q=s=>el.querySelector(s),sh=[v[2],v[3]],hp=[v[8],v[9]],R=fr?[v[2]+17,v[3]+4]:sh,Hr=fr?[v[8]+8,v[9]]:hp,E=[v[4],v[5]],H=[v[6],v[7]],Kn=[v[10],v[11]],F=[v[12],v[13]],S_=(e,d)=>e&&e.setAttribute("d",d);
  ["bk","fk"].forEach(c=>{const g=q("."+c);S_(g.querySelector(".u"),TP(R[0],R[1],E[0],E[1],8,6.5));S_(g.querySelector(".f"),TP(E[0],E[1],H[0],H[1],6.5,4.5));S_(g.querySelector(".th"),TP(Hr[0],Hr[1],Kn[0],Kn[1],11,8));S_(g.querySelector(".ca"),TP(Kn[0],Kn[1],F[0],F[1],8,5));const h=g.querySelector(".hd"),f=g.querySelector(".ft");h.setAttribute("cx",H[0]);h.setAttribute("cy",H[1]);f.setAttribute("cx",F[0]+4);f.setAttribute("cy",F[1]-3)});
  const hd=q(".h");hd.setAttribute("cx",v[0]);hd.setAttribute("cy",v[1]);S_(q(".nk"),TP(v[0],v[1],sh[0],sh[1]+2,5,6));
@@ -262,7 +297,7 @@ function fbInit(){if(!CFG.FIREBASE.apiKey||!window.firebase)return;try{firebase.
 function cloudSave(){clearTimeout(cst);cst=setTimeout(()=>{if(!FB||!U||!S.p||!S.wlog.length)return;const p=S.p,d={p,start:S.start,wlog:S.wlog,done:S.done,email:U.email,name:p.name,goal:p.goal,sessions:Object.values(S.done).filter(Boolean).length,lastW:S.wlog[S.wlog.length-1].w,updated:Date.now()},r=FB.collection("users").doc(U.uid);
  (CU?r.update(d):r.set({...d,premium:false,created:Date.now()})).catch(e=>console.log(e))},800)}
 const signIn=()=>firebase.auth().signInWithPopup(new firebase.auth.GoogleAuthProvider()).catch(e=>alert("Sign-in failed: "+e.message));
-const signOut=()=>firebase.auth().signOut().then(()=>{S={done:{},water:{},wlog:[]};try{localStorage.removeItem("fp")}catch(e){}CU=null;render()});
+const signOut=()=>firebase.auth().signOut().then(()=>{S={done:{},water:{},wlog:[]};try{localStorage.removeItem("fp")}catch(e){}CU=null;RMD=null;RMLOAD=0;HM=[];HT=null;render()});
 const isOwner=()=>FB&&U&&U.emailVerified&&(U.email||"").toLowerCase()==CFG.OWNER;
 const ownerCard=()=>`<div class="card"><h2>🔑 Owner dashboard</h2><p class="m">Only your verified Google account (${esc(CFG.OWNER)}) can read all members.</p><div class="row"><button onclick="loadUsers()">👥 Load members</button><button onclick="xl('xlsx')">📊 Excel</button></div><button class="g" onclick="xl('csv')">⬇️ Download CSV</button><div id="ot"></div></div>`;
 async function loadUsers(){try{const q=await FB.collection("users").get();ROWS=q.docs.map(d=>({id:d.id,...d.data()}));drawUsers()}catch(e){alert("Could not load members: "+e.message)}}
@@ -381,7 +416,7 @@ VM.work=()=>{const L=V().wl,e=L.length?L[L.length-1].e:"",c=EXD.find(x=>x.name==
 VM.diet=()=>_d()+(FD.length?`<div class="card"><h2>🍎 Food database</h2>${FD.map(f=>`<div class="ex" style="justify-content:space-between"><div><b>${esc(f.name)}</b><br><span class="m">${f.kcal} kcal · P${f.p} C${f.c} F${f.f}</span></div><button class="g" style="width:auto;margin:0;padding:6px 10px" onclick="foodAdd('${f.id}')">+ Log</button></div>`).join("")}</div>`:"");
 VM.body=()=>_b()+photoCard();
 VM.pro=()=>_p()+(FB&&BK.length?`<div class="card"><h2>💬 Messages & feedback</h2>${BK.map(b=>`<p><b>${esc(b.tn||"")}${isOwner()?" · "+esc(b.email||""):""}</b></p>${(b.msgs||[]).map(m=>`<p class="m"><b>${m.f=="owner"?"Professional":"You"}:</b> ${esc(m.t)}</p>`).join("")||'<p class="m">No messages yet.</p>'}<input id="mg${b.id}" maxlength="400" placeholder="Message"><button class="g" onclick="sendMsg('${b.id}')">Send</button>${isOwner()?`<input id="fb${b.id}" maxlength="400" placeholder="Plan review / monthly assessment"><button class="g" onclick="sendFb('${b.id}')">Save feedback</button>`:""}${b.fb?`<p class="m">📝 ${esc(b.fb)}</p>`:""}`).join("<hr>")}</div>`:"");
-VM.fun=()=>`${AN.length?`<div class="card"><h2>📣 Announcements</h2>${AN.slice(-3).reverse().map(a=>`<p class="m">${esc(a.text)}</p>`).join("")}</div>`:""}`+_f()+`<div class="card"><h2>🔔 Smart reminders</h2><p class="m">Water, meal and step nudges as browser notifications (they fire while the app is open).</p><button onclick="remNow()">${localStorage.fpr?"✅ Enabled":"Enable reminders"}</button></div>`;
+VM.fun=()=>`${AN.length?`<div class="card"><h2>📣 Announcements</h2>${AN.slice(-3).reverse().map(a=>`<p class="m">${esc(a.text)}</p>`).join("")}</div>`:""}`+_f()+`<div class="card"><h2>🔔 Smart reminders</h2><p class="m">Water, meal and step nudges as browser notifications (they fire while the app is open).</p><button onclick="remNow()">${localStorage.fpr?"✅ Enabled":"Enable reminders"}</button></div>`+remCard();
 VM.adm=()=>{if(!isOwner())return"";if(!FB)return'<div class="card"><p class="m">Sign in with Google to use owner tools.</p></div>';const now=Date.now(),act=UR.filter(u=>u.premium&&(!u.vipUntil||u.vipUntil>now)).length;
  return`<div class="card"><h2>📊 Analytics</h2><button onclick="loadAn()">Load analytics</button>${UR.length?`<div class="st"><div><b>${UR.length}</b>members</div><div><b>${act}</b>active VIP</div><div><b>${UR.filter(u=>u.premium&&u.vipUntil&&u.vipUntil<=now).length}</b>expired</div></div><p class="m">${UR.filter(u=>u.vipRequested&&!u.premium).length} pending requests · ${UR.reduce((a,u)=>a+(u.sessions||0),0)} guided sessions · ${UR.filter(u=>u.updated>now-7*864e5).length} active in 7 days</p>`:""}<p class="m">Grant, revoke or set expiry in the Owner dashboard below (Members).</p></div>
  <div class="card"><h2>🎚 Module availability</h2>${VT.filter(x=>x[0]!="adm").map(x=>`<label class="chk" style="font-weight:600"><input type="checkbox" ${CF.off.includes(x[0])?"":"checked"} onchange="setOff('${x[0]}',this.checked)">${x[1]} ${x[2]}</label>`).join("")}<p class="m">Unchecked modules are hidden from VIP members. You always keep access.</p></div>
@@ -406,7 +441,7 @@ let CV=null,CD=0;
 const chK=(c,d)=>"ch-"+c.id+"-"+d,chProg=c=>[...Array(c.d)].filter((_,i)=>S.done[chK(c,i+1)]).length,chSt=c=>(V().chal||{})[c.id],
  chDay=c=>{const s=chSt(c);return s?Math.min(c.d,Math.floor((new Date(td())-new Date(s.start))/864e5)+1):0},
  chSess=(c,d)=>c.ty=="mind"?null:session(c.ty,Math.ceil(d/7),S.p,d%4);
-const chCover=c=>`<div class="cvr" style="background:linear-gradient(135deg,${c.g[0]},${c.g[1]})">${c.pro?'<span class="pro">👑 Pro</span>':""}${fig(c.pose)}</div>`;
+const chCover=c=>`<div class="cvr" style="background:linear-gradient(135deg,${c.g[0]},${c.g[1]})">${c.pro?'<span class="pro">👑 Pro</span>':""}${fig0(c.pose)}</div>`;
 const openCh=id=>{CV=id;CD=0;render();slide(1);scrollTo({top:0})},backCh=()=>{CV=null;render();slide(-1)};
 const chStart=id=>{const v=V();(v.chal||(v.chal={}))[id]={start:td()};vsv();render()};
 const chReset=id=>{if(!confirm("Restart this challenge and clear its progress?"))return;const c=CHS.find(x=>x.id==id);for(let i=1;i<=c.d;i++)delete S.done[chK(c,i)];delete V().chal[id];vsv();save();CD=0;render()};
@@ -421,4 +456,86 @@ function chDetail(c){const lock=c.pro&&!vipOK(),cur=chDay(c),sel=CD||cur||1,n=ch
   <h2 style="margin-top:14px">Day ${sel}${rest?" · Rest & recover":""}</h2>${rest?'<p class="m">Light walk, stretching and 7–8 hours of sleep. Recovery is where progress happens.</p>':c.ty=="mind"?`<p><b>${MIND[(sel-1)%MIND.length]}</b></p><p class="m">Open the VIP Recovery tab for a guided breathing or meditation timer.</p>`:`<p class="m">🔥 ${s.warm}</p>${s.ex.map(exCard).join("")}<div class="ex">${fig(an(s.cardio.replace(/^\d+ min /,"")))}<div><b>🏃 Cardio</b><br><span class="m">${esc(s.cardio)}</span></div></div><p class="m">🧘 ${s.cool}</p>`}
   ${!rest&&c.ty!="mind"?`<button onclick="startCh('${c.id}',${sel})">▶ Start guided workout</button>`:""}<button class="${done?"g":""}" onclick="${done?"":`chDone('${c.id}',${sel})`}">${done?"✅ Day complete":"Mark day complete"}</button><button class="g" onclick="chReset('${c.id}')">Restart challenge</button>`;
  return`<button class="g" style="margin:0 0 12px" onclick="backCh()">← All challenges</button><div class="ch">${chCover(c)}<div class="chb"><h3>${esc(c.t)}</h3><p class="m">${c.d} days · ${c.ty=="mind"?"Recovery & mobility":c.ty}</p><p>${esc(c.ds)}</p>${b}</div></div>`}
+
+/* ===== Lottie loader + auto-start for Lottie containers ===== */
+(function(){const u=CFG.LOTTIE&&CFG.LOTTIE.loader;if(u&&window.lottie)ltData(u).then(d=>{const b=$("#ld .db");if(!b)return;b.innerHTML="";lottie.loadAnimation({container:b,renderer:"svg",loop:true,autoplay:true,animationData:JSON.parse(JSON.stringify(d))})}).catch(()=>{})})();
+let ltq=0;new MutationObserver(()=>{if(!ltq)ltq=requestAnimationFrame(()=>{ltq=0;ltInit()})}).observe(document.body,{childList:true,subtree:true});ltInit();
+
+/* ===== Keep typed text and focus when the app re-renders; scroll chat to the latest message ===== */
+const _rd=render;render=function(){const ids=["hq","hc"],dr=ids.map(i=>{const e=$("#"+i);return e?[e.value,document.activeElement==e]:null});_rd.apply(this,arguments);ids.forEach((i,k)=>{const e=$("#"+i);if(e&&dr[k]){e.value=dr[k][0];if(dr[k][1])e.focus({preventScroll:true})}});const m=$("#hm");if(m)m.scrollTop=m.scrollHeight};
+
+/* ===== Health research assistant: PubMed search + optional AI explanation (CFG.HEALTH_AI) ===== */
+const HTOP=[["Back pain","low back pain exercise"],["Knee pain","knee osteoarthritis exercise"],["Weight loss","weight loss diet exercise"],["Type 2 diabetes","type 2 diabetes exercise diet"],["Blood pressure","hypertension exercise diet"],["Sleep","sleep quality exercise"],["Stress & anxiety","anxiety stress exercise"],["Cholesterol","cholesterol diet exercise"],["Building muscle","resistance training protein muscle hypertrophy"],["PCOS","polycystic ovary syndrome lifestyle"],["Heart health","cardiovascular disease exercise prevention"],["Pregnancy","exercise pregnancy"]];
+let HM=[],HT=null,HBUSY=0,HPERS=false;
+const hT=()=>HT||(HT=(S.ht||[]).slice(0,8));
+const H_STOP=new Set("a an the and or of to for in on at is are was were be been do does did can could should would will may might my your our i me we you it its this that these those with about what how why when which who from as by if so than then too very just not no into out up down over under again more most some any each other such only own same have has had get got need needs want like help better best good bad".split(" "));
+const H_RED=/chest pain|can'?t breathe|cannot breathe|trouble breathing|difficulty breathing|heart attack|having a stroke|face droop|slurred speech|sudden (weakness|numbness|vision loss|severe headache)|unconscious|passed out|seizure|severe bleeding|overdose|poison|anaphyla|throat (is )?(swelling|closing)|coughing (up )?blood|vomiting blood|suicid|kill myself|end my life|want to die|self[- ]harm|hurt myself/i;
+const H_SELF=/suicid|kill myself|end my life|want to die|self[- ]harm|hurt myself/i;
+const TYP='<div class="bb a tp"><i></i><i></i><i></i></div>';
+const hKw=q=>[...new Set(q.toLowerCase().replace(/[^a-z0-9\s-]/g," ").split(/\s+/).filter(w=>w.length>2&&!H_STOP.has(w)))].slice(0,5);
+const hTopic=n=>(HTOP.find(x=>x[0]==n)||[n,n])[1];
+function hTerms(q){const T=hT(),k=hKw(q),L=q.toLowerCase(),sel=T.filter(n=>n.toLowerCase().split(/\s+/).some(w=>w.length>3&&L.includes(w))),tp=(sel.length?sel:T).map(hTopic),a=k.length?"("+k.join(" AND ")+")":"",b=tp.length?"("+tp.map(t=>"("+t+")").join(" OR ")+")":"";
+ return k.length?[...new Set([b?a+" AND "+b:a,a])]:(b?[b]:[])}
+function hParse(x){const d=new DOMParser().parseFromString(x,"text/xml");return[...d.querySelectorAll("PubmedArticle")].map(a=>{const g=s=>{const e=a.querySelector(s);return e?e.textContent.trim():""},ab=[...a.querySelectorAll("Abstract > AbstractText")].map(e=>{const l=e.getAttribute("Label");return(l?l+": ":"")+e.textContent.trim()}).join(" ");
+ return{pmid:g("MedlineCitation > PMID"),title:g("ArticleTitle"),journal:g("Journal > Title"),year:g("JournalIssue > PubDate > Year")||g("ArticleDate > Year")||g("JournalIssue > PubDate > MedlineDate").slice(0,4),type:[...a.querySelectorAll("PublicationType")].map(e=>e.textContent).find(t=>/review|meta|trial/i.test(t))||"",abs:ab.slice(0,2500)}}).filter(p=>p.pmid&&p.abs)}
+async function hPubmed(terms){const E="https://eutils.ncbi.nlm.nih.gov/entrez/eutils/",F=" AND hasabstract[text] AND (systematic review[pt] OR meta-analysis[pt] OR randomized controlled trial[pt] OR review[pt]) AND 2012:3000[dp]";
+ for(const t of terms)for(const s of [F," AND hasabstract[text]"]){
+  const r=await fetch(E+"esearch.fcgi?db=pubmed&retmode=json&retmax=5&sort=relevance&tool=fitpath&term="+encodeURIComponent(t+s));if(!r.ok)throw new Error("PubMed "+r.status);
+  const ids=((await r.json()).esearchresult||{}).idlist||[];if(!ids.length)continue;
+  const x=await fetch(E+"efetch.fcgi?db=pubmed&retmode=xml&tool=fitpath&id="+ids.join(","));if(!x.ok)throw new Error("PubMed "+x.status);
+  const P=hParse(await x.text());if(P.length)return P}
+ return[]}
+const hConc=a=>{const m=a.match(/(?:CONCLUSIONS?|INTERPRETATION|IMPLICATIONS?)\s*:\s*(.+)$/i);let s=m?m[1]:(a.match(/[^.!?]+[.!?]+/g)||[a]).slice(-2).join(" ").trim();return s.length>380?s.slice(0,377)+"…":s};
+const hFmt=(t,src)=>esc(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\[(\d+)\]/g,(m,n)=>src&&src[n-1]?`<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(src[n-1].pmid)}/" target="_blank" rel="noopener">[${n}]</a>`:m).replace(/\n/g,"<br>");
+const hBub=m=>m.r=="u"?`<div class="bb u">${esc(m.t)}</div>`:`<div class="bb a">${m.warn?`<div class="warn">${esc(m.t)}</div>`:hFmt(m.t,m.src)}${m.src&&m.src.length?`<div class="src"><b>Sources (PubMed)</b>${m.src.map((p,i)=>`<br>[${i+1}] <a href="https://pubmed.ncbi.nlm.nih.gov/${esc(p.pmid)}/" target="_blank" rel="noopener">${esc(p.title)}</a> · ${esc(p.journal)} ${esc(p.year)}${p.type?" · "+esc(p.type):""}`).join("")}</div>`:""}</div>`;
+function hPush(m){HM.push(m);const b=$("#hm");if(!b)return;const w=b.querySelector(".hw");if(w)w.remove();const t=b.querySelector(".tp");if(t)t.remove();b.insertAdjacentHTML("beforeend",hBub(m));if(HBUSY)b.insertAdjacentHTML("beforeend",TYP);b.scrollTop=b.scrollHeight}
+function hTyping(on){const b=$("#hm"),s=$("#hs");if(s)s.disabled=!!on;if(!b)return;const t=b.querySelector(".tp");if(on&&!t){b.insertAdjacentHTML("beforeend",TYP);b.scrollTop=b.scrollHeight}if(!on&&t)t.remove()}
+function hTop(n){const T=hT(),i=T.indexOf(n);i<0?T.push(n):T.splice(i,1);S.ht=T;save();render()}
+function hAdd(){const el=$("#hc"),v=((el&&el.value)||"").trim().replace(/\s+/g," ");if(!v)return;const T=hT();if(!T.some(x=>x.toLowerCase()==v.toLowerCase())&&T.length<8)T.push(v);S.ht=T;save();render()}
+const hProf=()=>({age:S.p.a,sex:S.p.g=="m"?"male":"female",weight_kg:S.p.w,goal:S.p.goal||"lose",limitation:S.p.lim});
+async function hSend(t){const el=$("#hq"),q=(typeof t=="string"?t:el?el.value:"").trim();if(!q||HBUSY)return;if(el)el.value="";
+ hPush({r:"u",t:q});
+ if(H_RED.test(q))return hPush({r:"a",warn:1,t:H_SELF.test(q)?"I'm really sorry you're going through this. You deserve support right now: please contact your local emergency number or a crisis line, or reach out to someone you trust and stay with them. A research chat isn't the right place for this.":"This could be an emergency. Please call your local emergency number or go to the nearest emergency department now instead of asking an app. If someone is with you, ask them to help."});
+ if(!vipOK()){const k="fphq"+td(),n=+(localStorage[k]||0);if(n>=CFG.FREE_AI_DAILY)return hPush({r:"a",t:`You've used today's ${CFG.FREE_AI_DAILY} free research questions. VIP members get unlimited questions.`});try{localStorage[k]=n+1}catch(e){}}
+ HBUSY=1;hTyping(1);
+ try{const P=await hPubmed(hTerms(q));
+  if(!P.length)return hPush({r:"a",t:"I couldn't find studies that match that closely. Try a more specific question in English (for example “resistance training for knee osteoarthritis”) or pick a topic above."});
+  let ans="";
+  if(CFG.HEALTH_AI&&U){const tok=await U.getIdToken(),r=await fetch(CFG.HEALTH_AI,{method:"POST",headers:{"Content-Type":"application/json",Authorization:"Bearer "+tok},body:JSON.stringify({q,pmids:P.map(p=>p.pmid),history:HM.slice(0,-1).filter(m=>!m.warn&&m.t).slice(-6).map(m=>({role:m.r=="u"?"user":"assistant",content:m.t.slice(0,800)})),topics:hT(),profile:HPERS?hProf():null})});
+   if(r.status==429)return hPush({r:"a",t:`You've used today's ${CFG.FREE_AI_DAILY} free AI answers. VIP members get unlimited answers.`});
+   if(!r.ok)throw new Error("AI "+r.status);ans=((await r.json()).answer||"").trim()}
+  const intro=CFG.HEALTH_AI?(U?"The AI assistant didn't respond, so here is what the studies conclude:":"Sign in with Google (Me tab) to get an AI-written answer. Meanwhile, here is what the studies conclude:"):"Here is what the most relevant studies conclude:";
+  hPush(ans?{r:"a",t:ans,src:P}:{r:"a",t:intro+"\n\n"+P.map((p,i)=>`[${i+1}] ${hConc(p.abs)}`).join("\n\n"),src:P})}
+ catch(e){hPush({r:"a",t:"I couldn't reach the research service just now. Check your connection and try again."})}
+ finally{HBUSY=0;hTyping(0)}}
+function healthChat(){const T=hT(),ai=!!CFG.HEALTH_AI,lim=vipOK()?"":`<p class="m">Free plan: ${Math.max(0,CFG.FREE_AI_DAILY-(+localStorage["fphq"+td()]||0))} of ${CFG.FREE_AI_DAILY} questions left today.</p>`,chips=[...HTOP.map(x=>x[0]),...T.filter(n=>!HTOP.some(x=>x[0]==n))];
+ return`<div class="card"><h2>🩺 Health research assistant</h2><p class="m">Ask a health or fitness question. I search PubMed for recent reviews and trials on your topics${ai?" and explain what they found, with numbered citations":" and show what the studies conclude"}. Educational information only, not a diagnosis.</p>
+ <label>Your topics</label><div class="chips">${chips.map(n=>`<button type="button" class="${T.includes(n)?"on":""}" data-n="${esc(n)}" onclick="hTop(this.dataset.n)">${esc(n)}</button>`).join("")}</div>
+ <div class="hsend" style="margin-top:8px"><input id="hc" maxlength="40" placeholder="Add your own topic (e.g. gout, scoliosis)" onkeydown="if(event.key=='Enter')hAdd()"><button class="g" onclick="hAdd()">Add</button></div></div>
+ <div class="card"><div id="hm" class="hm" role="log" aria-live="polite">${HM.length?HM.map(m=>hBub(m)).join(""):`<div class="hw"><p class="m">Try one of these:</p><div class="chips">${["What are the safest exercises for lower back pain?","How much protein do I need to build muscle?","Does intermittent fasting help with weight loss?"].map(s=>`<button type="button" onclick="hSend(this.textContent)">${s}</button>`).join("")}</div></div>`}${HBUSY?TYP:""}</div>
+ <div class="hsend" style="margin-top:10px"><input id="hq" maxlength="300" placeholder="Ask in English for the best research matches" onkeydown="if(event.key=='Enter')hSend()"><button id="hs" onclick="hSend()" ${HBUSY?"disabled":""}>Send</button></div>
+ ${ai?`<label class="chk" style="font-weight:500;font-size:.85rem;margin-top:8px"><input type="checkbox" ${HPERS?"checked":""} onchange="HPERS=this.checked">Personalise with my age, sex, weight, goal and limitation (shared with the AI)</label>`:""}${lim}${HM.length?'<button class="g" onclick="HM=[];render()">Clear chat</button>':""}
+ <p class="m">Answers come from published studies and may not fit your situation. For symptoms, injuries or medication decisions, see a qualified clinician. In an emergency, call your local emergency number.</p></div>`}
+
+/* ===== Email reminders (VIP): saved to Firestore, sent by the sendReminders Cloud Function ===== */
+const TZ=(()=>{try{return Intl.DateTimeFormat().resolvedOptions().timeZone||"UTC"}catch(e){return"UTC"}})();
+let RMD=null,RMLOAD=0;
+function loadRem(){if(!FB||!U||RMLOAD)return;RMLOAD=1;FB.collection("reminders").doc(U.uid).get().then(d=>{RMD=d.exists?d.data():{enabled:false};render()}).catch(()=>{RMD={enabled:false};render()})}
+const RTY=[["workout","🏋️","Today's workout"],["water","💧","Drink water"],["meals","🍽","Log meals"]];
+const remDay=d=>{const a=RMD.days||(RMD.days=[1,2,3,4,5,6,7]),i=a.indexOf(d);i<0?a.push(d):a.splice(i,1);a.sort();render()};
+const remTy=(k,on)=>{(RMD.types||(RMD.types={workout:1,water:1,meals:1}))[k]=on?1:0};
+function remCard(){
+ if(!vipOK())return`<div class="card lock"><h2>📧 Email reminders <span class="pill">VIP</span></h2><p class="m">Get your daily workout, water and meal reminders by email at the time you choose.</p><button onclick="goTab('prem')">Get VIP access</button></div>`;
+ if(!FB||!U)return`<div class="card"><h2>📧 Email reminders</h2><p class="m">Sign in with Google (Me tab) so reminders can be sent to your verified email address.</p></div>`;
+ loadRem();if(!RMD)return`<div class="card"><h2>📧 Email reminders</h2><p class="m">Loading…</p></div>`;
+ const r=RMD,days=r.days||[1,2,3,4,5,6,7],ty=r.types||{workout:1,water:1,meals:1};
+ return`<div class="card"><h2>📧 Email reminders</h2><p class="m">Sent to <b>${esc(U.email)}</b> · time zone ${esc(TZ)}. Emails arrive within about 15 minutes of the time you pick.</p>
+ <label class="chk"><input type="checkbox" ${r.enabled?"checked":""} onchange="RMD.enabled=this.checked">Send me reminders</label>
+ <label>Time of day<input type="time" value="${esc(r.time||"07:00")}" oninput="RMD.time=this.value"></label>
+ <label>Days</label><div class="vt" style="grid-template-columns:repeat(7,1fr)">${[1,2,3,4,5,6,7].map(d=>`<button type="button" class="${days.includes(d)?"on":""}" onclick="remDay(${d})">${DN[d]}</button>`).join("")}</div>
+ <label>Remind me to</label>${RTY.map(([k,e,t])=>`<label class="chk" style="font-weight:600"><input type="checkbox" ${ty[k]?"checked":""} onchange="remTy('${k}',this.checked)">${e} ${t}</label>`).join("")}
+ <button onclick="saveRem()">Save reminders</button><p id="rmsg" class="m"></p></div>`}
+function saveRem(){const p=S.p,r=RMD,days=r.days||[1,2,3,4,5,6,7];if(!/^\d\d:\d\d$/.test(r.time||"07:00"))return bad("Choose a time of day.");if(r.enabled&&!days.length)return bad("Pick at least one day.");
+ const d={uid:U.uid,email:U.email,name:p.name,enabled:!!r.enabled,time:r.time||"07:00",days,types:r.types||{workout:1,water:1,meals:1},tz:TZ,mins:p.m,plan:Object.fromEntries((DM[p.d]||DM[3]).map((x,i)=>[x,TYPES[p.d][i]])),url:/^https:/.test(location.href)?location.origin+location.pathname:"",updated:Date.now()};
+ FB.collection("reminders").doc(U.uid).set(d,{mergeFields:Object.keys(d)}).then(()=>{RMD=Object.assign({},RMD,d);const m=$("#rmsg");if(m)m.textContent=d.enabled?"✅ Saved. Your first email arrives at "+d.time+" ("+TZ+").":"✅ Saved. Reminders are off."}).catch(e=>alert(e.message))}
 </script></body></html>
